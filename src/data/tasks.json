@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Finish project report",
+    "description": "Complete the final draft and send it to the manager",
+    "status": "in_progress",
+    "priority": "high",
+    "due_date": "2026-04-22",
+    "created_at": "2026-04-18T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Buy groceries",
+    "description": "Milk, eggs, rice, vegetables",
+    "status": "pending",
+    "priority": "medium",
+    "due_date": "2026-04-20",
+    "created_at": "2026-04-19T08:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Workout",
+    "description": "30 minutes cardio and strength training",
+    "status": "completed",
+    "priority": "low",
+    "due_date": "2026-04-19",
+    "created_at": "2026-04-19T06:00:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Team meeting",
+    "description": "Weekly sync with development team",
+    "status": "pending",
+    "priority": "high",
+    "due_date": "2026-04-21",
+    "created_at": "2026-04-18T14:00:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Read book",
+    "description": "Read 20 pages of a novel",
+    "status": "in_progress",
+    "priority": "low",
+    "due_date": "2026-04-23",
+    "created_at": "2026-04-17T20:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Fix bugs",
+    "description": "Resolve issues reported in the bug tracker",
+    "status": "in_progress",
+    "priority": "high",
+    "due_date": "2026-04-24",
+    "created_at": "2026-04-18T09:00:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Call client",
+    "description": "Discuss project requirements and updates",
+    "status": "pending",
+    "priority": "medium",
+    "due_date": "2026-04-20",
+    "created_at": "2026-04-19T11:00:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Backup data",
+    "description": "Perform full system backup",
+    "status": "completed",
+    "priority": "high",
+    "due_date": "2026-04-18",
+    "created_at": "2026-04-17T22:00:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Plan trip",
+    "description": "Research destinations and book tickets",
+    "status": "pending",
+    "priority": "medium",
+    "due_date": "2026-04-30",
+    "created_at": "2026-04-16T18:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Clean workspace",
+    "description": "Organize desk and remove clutter",
+    "status": "completed",
+    "priority": "low",
+    "due_date": "2026-04-19",
+    "created_at": "2026-04-19T07:00:00Z"
+  }
+]
